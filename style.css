@@ -1,0 +1,138 @@
+/* External Stylesheet for Shopping Cart
+   Location: ./style/style.css
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Icon Styling */
+i {
+    font-size: 35px;
+    cursor: pointer;
+    margin: 0 10px;
+    color: black;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+i:hover {
+    transform: scale(1.1);
+}
+
+/* Layout Containers */
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 20px;
+}
+
+.shopping-card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #e7e7e7;
+    border-radius: 15px;
+    padding: 3%;
+    margin: 50px 0;
+    width: 95%;
+    max-width: 1100px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Price and Quantity Typography */
+.total-price {
+    margin-bottom: 20px;
+}
+
+.total-price span {
+    font-size: 30px;
+}
+
+.total {
+    font-weight: bold;
+    color: #198754; /* Success green */
+}
+
+/* Product Grid */
+.list-products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    gap: 25px;
+    width: 100%;
+}
+
+/* Card Customization */
+.card {
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    border-radius: 8px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.quantity {
+    font-size: 25px;
+    font-weight: bold;
+    min-width: 40px;
+    display: inline-block;
+}
+
+.card-body div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* Specific Icon Colors */
+.fa-plus-circle {
+    color: #198754;
+}
+
+.fa-minus-circle {
+    color: #ffc107;
+}
+
+.fa-trash-alt {
+    color: #de6b5c;
+}
+
+/* Animation Classes */
+.fade-out {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .list-products {
+        flex-direction: column;
+        align-items: center;
+    }
+}
